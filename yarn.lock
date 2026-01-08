@@ -36,7 +36,7 @@ __metadata:
   resolution: "04-react@workspace:apps/diary/04-react"
   dependencies:
     "@react-router/dev": "npm:^7.8.2"
-    "@react-router/node": "npm:^7.8.2"
+    "@react-router/node": "npm:^7.9.4"
     "@react-router/serve": "npm:^7.8.2"
     "@tailwindcss/vite": "npm:^4.1.12"
     "@types/react": "npm:^19.1.12"
@@ -1366,7 +1366,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-router/node@npm:7.8.2, @react-router/node@npm:^7.8.2":
+"@react-router/node@npm:7.8.2":
   version: 7.8.2
   resolution: "@react-router/node@npm:7.8.2"
   dependencies:
@@ -1378,6 +1378,21 @@ __metadata:
     typescript:
       optional: true
   checksum: 10c0/aab6aa24098a1883d2aff5a77ee1ae26e51049901d2278ca0bde35925c0046da9151245b311023ac5e3ce57bd416f796a5a06ed5543b3ff1fff2886bb35ecf19
+  languageName: node
+  linkType: hard
+
+"@react-router/node@npm:^7.9.4":
+  version: 7.12.0
+  resolution: "@react-router/node@npm:7.12.0"
+  dependencies:
+    "@mjackson/node-fetch-server": "npm:^0.2.0"
+  peerDependencies:
+    react-router: 7.12.0
+    typescript: ^5.1.0
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10c0/ae530e73a7856a73bd46c553a95054b0fdee5357de9b0d0c057c7e05b52930e4330f3f18b52e019aa8f466422400ae89d93201f6595c74355905bc0859b0700e
   languageName: node
   linkType: hard
 
